@@ -24,7 +24,7 @@ UNIST Vision and Learning Lab
 
 ### 01. Computer Vision
 
-- [ ] Lecture 01
+- [x] Lecture 01
 - [ ] Lecture 02
 - [ ] Lecture 03
 - [ ] Lecture 04
