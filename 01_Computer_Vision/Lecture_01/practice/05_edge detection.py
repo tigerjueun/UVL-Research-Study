@@ -1,5 +1,13 @@
 # Practice 05: Edge Detection & Canny Edge Detector
-
+# Edge -> 이미지에서 밝기가 급격하게 변화하는 경계 -> 물체의 형태, 윤곽선, 구조적 특징 파악
+# Sobel + THreshold 한계점 -> boundary가 두껍게 표기, 노이즈가 경계로 검출, 약한 경계 사라짐;
+# Cany Edge Detector's Step: Gaussian Smoothing -> Gradient Calculation -> Non-Max Suppression
+#                                -> Double Threshold -> Edge Tracking by Hysteresis -> Final Edge Map
+#   Step 1) Gaussian Smoothing: 미분 연산이 노이즈에 민감하여 Gaussian Filter 적용
+#   Step 2) Gradient Calculation: Magnitude & Orientation
+#   Step 3) Non-Maximum Suppression(NMS): Gradient 방향을 따라 주변 픽셀과 비교하여 국소 최댓값만 남기는 과정
+#   Step 4) Double Threshold: T_low & T_high    ->   Strong / Weak / Non - Edge Decision
+#   Step 5) Edge Tracking by Hysteresis: Weak Edge가 Strong Edge와 Connect시, 실제 경계의 일부일 가능성 높다 판정
 
 import cv2
 import numpy as np
