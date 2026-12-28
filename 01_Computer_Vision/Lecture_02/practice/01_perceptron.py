@@ -1,10 +1,16 @@
-# Practice 01: Deep Learning & Artificial Neuron
+# <Practice 01: Deep Learning & Artificial Neuron>
+
+# 1. Classical CV vs Deep Learning
 # Classical CV: Handcrafted Feature -> 사람이 직접 특징 추출 방법을 설계하는 방식
 # Deep Learning: Learned Feature -> 학습 데이터를 기반으로 모델이 필요한 특징을 스스로 학습하는 방식
 # End to End learning: 입력부터 최종 출력까지 연결된 모델을 최종학습 목표에 맞춰 함께 최적화하는 방식
+
+# 2. Artificial Learning
 # Artificial Learning: 여러 input을 받아 각각의 weight를 곱하고, 
 #                       Bias를 더한 뒤 Activation Function을 통해 Output을 생성하는 신경망의 기본 연산 단위
 #                       1) weighted sum         2) Activation
+
+# 3. Perceptron & Single-Layer perceptron
 # Perception: Weighted Sum과 Step Activation Function을 이용하여 Binary Classification을 수행하는 기본 신경망 모델
 #             1) Decision bounday: 서로 다른 class 구분 경계
 # Lim. Single-Layer perceptron은 non-linearity한 XOR 같은 비선형 분류 문제를 해결할 수 없다.
