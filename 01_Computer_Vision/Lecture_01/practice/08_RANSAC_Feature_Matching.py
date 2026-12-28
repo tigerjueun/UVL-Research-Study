@@ -15,7 +15,7 @@
 # 2. RANSAC(Random Sample Consensus)
 #   STEP 1) Random Sampling         -> 대응점 중 최소 4쌍을 무작위로 선택
 #   STEP 2) Model Estimation        -> 선택한 대응점의 Homography 추정
-#   STEP 3) Reprojection            -> 추정 Homography로 나머지 특정점 변환
+#   STEP 3) Reprojection            -> 추정 Homography로 나머지 특징점 변환
 #   STEP 4) Inlier Classification   -> 변환 오차 Threshold 이하인 대응점 분류
 #   STEP 5) Repeat                  -> 무작위 선택과 모델 평가 반복
 #   STEP 6) Model Refinement        -> 가장 많은 지지 model 선택 & 정제 from Inlier
@@ -24,7 +24,7 @@
 # Outlier: 추정된 모델과 일관성이 낮은 Data
 # Model: 추정하려는 직선, 평면, Homography..
 # Consensus: 해당 모델을 지지하는 Data 집합
-# Reprojection Error: 실제 대응점과 예특 위치 사이의 거리
+# Reprojection Error: 실제 대응점과 예측 위치 사이의 거리
 
 
 import cv2
