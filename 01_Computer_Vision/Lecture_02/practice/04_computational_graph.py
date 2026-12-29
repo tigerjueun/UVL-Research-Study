@@ -19,7 +19,7 @@
 # -> Analytical Gradient => Numerical Gradient => Comparison
 # -> 직접 구현한 미분식 및 Backpropagation 검증에 활용
 # -> Numerical Differentiation은 대규모 모델의 실제 학습에 사용하기엔 연산량이 too much함
- 
+   
 
 import numpy as np
 import matplotlib.pyplot as plt
