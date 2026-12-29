@@ -1,12 +1,21 @@
-# Practice 03: Gradient Descent
+# <Practice 03: Gradient Descent>
+# 1. Gradient Descent & Optimization
+# -> Loss Function의 Gradient 반대 방향으로 Parameter를 반복 갱신하여, Loss를 최소화하는 최적화 방법
 # 
+# 2. Learning Rate & Convergence 
+# -> Learning Rate: GRadinet에 따른 Parameter 갱신 크기를 결정하는 Hyperparameter
+# -> 적절한 Learning Rate는 Loss Function, Optimizer, Model Architecture 등에 따라 달라진다.
 # 
+# 3. Loss landscape
+#   1) Local Meninum: 주변 영역의 최솟값
+#   2) Global Maximun: 전체 영역의 최솟값 
+#   3) Saddle Point: 방향에 따라 함수가 증가하거나 감소하는 정지점
+# -> Gradient = 0이라고 반드시 Glocal Min.은 아님
 # 
-# 
-# 
-# 
-# 
-# 
+# 4. Optimizer & Learning Rate Scheduler
+#   1) Optimizer: Gradient를 이용하여 Parameter를 최적화하는 알고리즘 -> Parameter Update
+#   2) Scheduler: 학습 진행에 따라 Learning Rate를 변경하는 방법 -> Learning Rate Update
+
 
 
 import numpy as np
