@@ -1,12 +1,22 @@
 # <Practice 02: Differentiable Layers>
+# 1. differential layer 
+# -> 입력과 parameter에 대한 미분을 계산할 수 있는 신경망 계층
+# -> 각 parameter가 최종 Loss에 얼마나 영향을 주는지 계싼 가능 
 # 
-#  
-# 
-# 
-# 
-# 
-# 
-
+# 2. Three Rules od Differential Layer
+#   1) Forward Rule(순전파 규칙)
+#     -> y = f(X;e)
+#     -> 입력값과 현재 parameter를 이용해 출력값을 계산
+#     -> Practice 01; y = wx + b
+#   2) Backward Rule(역전파 규칙)
+#     -> 현재 layer의 입력이 변했을 때 출력이 얼마나 변하는지 계산
+#   3) Parameter Update Rule(파라미터 갱싱 규칙)
+#     -> Parameter가 최종 Loss에 얼마나 영향을 미치는지 계산하고, 
+#        Loss가 감소하는 방향으로 Parameter를 변경
+#     
+# 3. Loss Function
+# -> Prediction과 Ground truth 사이의 오차를 수치화하는 함수
+# -> Mean Squared Error(MSE)
 
 
 import numpy as np
