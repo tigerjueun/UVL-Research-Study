@@ -1,14 +1,31 @@
 # <Practice 05: Backpropagation & Autogard>
+# 1. Tensor & Automatic Differentiation
+# -> Tensor: 다차원 수치 배열을 표현하는 Pytorch의 기본 자료구조
+# -> 0D: Scalar / 1D: Vector / 2D: Matrix / nD: Tensor
+# -> Autograd: Forward 과정에서 Computational Graph를 구성하고 Chain Rule을 
+#              이용하여 Gradient 자동으로 계산하는 시스템
 # 
+# 2. Computational Graph & Gradient Tracking
+#   1) requires_grad = True: 자동 미분을 위한 연산 추적 활성롸 
+#   2) grad_fn : Tensor를 생성한 연산의 역전파 관련 객체
+#   3) Leaf Tensor: 연산으로 생성되지 않은 사용자 정의 Tensor 등 계산 그래프의 말단 Rensor
+# -> Pytorch는 기본적으로 requires_grad = True인 Leaf Tensor의 Gradient를 .grad에 저장한다.
+# -> backward() -> Gradient Calculation  / .grad -> Stored Gradient
 # 
+# 3. Graient Accumulation
+# -> Backward를 반복 실행하면 기존 Gradient에 새로운 Gradient가 합산된다.
+# -> 이전 Gradient가 의도치 않게 누적되면 잘못된 Parameter Update가 발생할 수 있다.
+# -> optimizer.zero_grad() -> Reset Gradient
 # 
+# 4. Pytorch Trainning Loop
+# -> Optimizer: 계산된 Gradient를 이용하여 Parameter를 갱신하는 알고리즘
+# -> Reset => Forward => Loss => Backward => Update => Repeat
+# -> Backward()와 optimizer.step()은 서로 다른 역할을 수행한다.
 # 
-# 
-# 
-# 
-# 
-# 
-# #
+# 5. Trainning vs Inference
+#   1) Trainning: Loss와 Gradient를 이용하여 Parameter를 학습하는 과정
+#   2) Inference: 학습된 Parameter를 이용하여 예측값을 계산하는 과정
+# -> Inference에서는 일반적으로 Gradient 계산이 필요하지 않으므로 연산 기록을 비활성화할 수 있다.
 
 
 
