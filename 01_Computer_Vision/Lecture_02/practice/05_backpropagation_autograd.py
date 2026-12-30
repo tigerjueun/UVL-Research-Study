@@ -1,4 +1,4 @@
-# <Practice 05: Backpropagation & Autogard>
+# <Practice 05: Backpropagation & Autograd>
 # 1. Tensor & Automatic Differentiation
 # -> Tensor: 다차원 수치 배열을 표현하는 Pytorch의 기본 자료구조
 # -> 0D: Scalar / 1D: Vector / 2D: Matrix / nD: Tensor
@@ -22,8 +22,8 @@
 # -> Reset => Forward => Loss => Backward => Update => Repeat
 # -> Backward()와 optimizer.step()은 서로 다른 역할을 수행한다.
 # 
-# 5. Trainning vs Inference
-#   1) Trainning: Loss와 Gradient를 이용하여 Parameter를 학습하는 과정
+# 5. Training vs Inference
+#   1) Training: Loss와 Gradient를 이용하여 Parameter를 학습하는 과정
 #   2) Inference: 학습된 Parameter를 이용하여 예측값을 계산하는 과정
 # -> Inference에서는 일반적으로 Gradient 계산이 필요하지 않으므로 연산 기록을 비활성화할 수 있다.
 
