@@ -1,27 +1,29 @@
 # <Practice 09: Activation FFunction>
+# 1. Activation Function
+# -> 뉴럼의 가중합을 출력으로 변환하는 함수 
+# -> 비선형 Activation이 없다면 여러 Affine Layer를 하나의 Affine Layer로 표현할 수 있다.
 # 
+# 2. sigmoid
+# -> Output Range: (0,1)
+# -> Maximum Gradient = 0.25 / Vanishing Gradient
 # 
+# 3. Tanh
+# -> Output Range: (-1, 1), Zero-centered
+# -> Vanishing Gradient
 # 
+# 4. ReLU
+# -> 양수영역에서 gradient 유지
+# -> Dying ReLU: 지속적인 음수 입력으로 Gradient가 0이 되는 문제
 # 
+# 5. Vanidhing Gradient
+# -> Backpropagation에서 작은 Gradient가 반복적으로 곱해져 앞쪽 Layer의 학습이 어려워지는 현상
 # 
+# 6. SiLU & Modern CNN
+# -> Smooth Activation Function / YOLOv8 사용
 # 
-# 
-# 
-# 
-# 
-# 
-# 
-# 
-# 
-# 
-# 
-# 
-# 
-# 
-# 
-# 
-# #
-
+# 7. Tensor Shape & Parameters
+# -> Tensor Shape 유지 / Learnable Parameters = 0
+# -> Convolution => Activation => Pooling
 
 
 import numpy as np
