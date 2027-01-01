@@ -24,7 +24,10 @@
 # -> Input image size 및 Batch size와 무관하다.
 # -> Parameter Count가 동일하더라도 Input size가 커지면 연산량과 
 #    Feature Map 메모리 사용량은 증가할 수 있다.
-
+# 
+# =========================================================================================
+# => Weight count, Total param., Input image -> Conv1 -> Conv2 문제 직접 풀고 값 찾아보기!! 
+# => 문제를 직접 풀어보면서 기억할 것!!!
 
 import numpy as np
 import torch
