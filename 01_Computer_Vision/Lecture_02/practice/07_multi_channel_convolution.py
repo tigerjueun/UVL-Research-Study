@@ -16,6 +16,11 @@
 #   2) Iteration: 한 Batch의 학습 반복 단위
 #   3) Epoch: 전체 학습 데이터를 한 번 순회하는 과정
 # -> Batch size가 증가해도 Model Parameter 개수는 증가하지 않는다.
+# 
+# 5. CNN Parameter Count
+#   1) weight Tensor Shape: (C_out, C_in, K_H, K_W)
+#   2) Weight Count: C_out * C_in * K_H * K_W
+#   3) Total Parameter Count: C_out(C_in * K_H * K_W + 1)
 # -> Input image size 및 Batch size와 무관하다.
 # -> Parameter Count가 동일하더라도 Input size가 커지면 연산량과 
 #    Feature Map 메모리 사용량은 증가할 수 있다.
