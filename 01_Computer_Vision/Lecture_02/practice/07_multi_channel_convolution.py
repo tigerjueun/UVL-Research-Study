@@ -9,7 +9,7 @@
 # 
 # 3. Tensor Shape
 # -> NCHW: Pytorch CNN에서 일반적으로 사용하는 Batch Tensor의 차원 순서
-# -> N: Batch size, C: Channels, H: Height, W: weight
+# -> N: Batch size, C: Channels, H: Height, W: width
 # 
 # 4. Batch size & Training
 #   1) Batch size: 한 번의 Forward 연산에서 함께 처리하는 데이터 개수
