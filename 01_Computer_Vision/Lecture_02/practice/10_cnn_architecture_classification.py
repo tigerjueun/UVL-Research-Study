@@ -1,24 +1,25 @@
 # <Practice 10: CNN Architecture & Classification>
+# 1. CNN Architecture
+# -> Input => Conv => Activation => Pooling => Flatten => FC -> Logits
+# -> Learnsble params: Conv2d & Linear
 # 
+# 2. Flatten & Fully Connected
+#   1) Flatten: 다차원 Tensor를 벡터(2D)로 변환     ->  (N,C,H,W) => (N, C*H*W)
+#   2) Fully Connected Layer: 모든 입력 특징을 연결하여 새로운 특징 또는 예측값 생성
 # 
+# 3. Logits & Softmax
+# -> Logits: 정규화되지 않은 Class별 출력 점수
+# -> Softmax Output Sum = 1
 # 
+# 4. Cross Entropy Loss
+# -> Pytorch CrossEntropyLLoss에는 Raw Logits를 입력
 # 
+# 5. Trainning Pipeline
+# -> Forward => Loss => Backward => Optimizer Step => Repeaet
 # 
-# 
-# 
-# 
-# 
-# 
-# 
-# 
-# 
-# 
-# 
-# 
-# 
-# 
-# 
-# #
+# 6. Evaluation
+# -> Accuracy = (N_correct / N_total)*100
+# -> model.eval() + torch.no_grad()
 
 
 
