@@ -1,16 +1,22 @@
 # <Practice 08: Pooling Layer>
+# 1. Pooling Layer
+# -> Pooling: Feature Map의 국소 영역에서 대표값을 추출하여 특징을 요약하는 연산
+# -> convolution => Feature Map => Pooling => Downsampling
+# -> Purpose: 공간 해상도 및 이후 연산량 감소
 # 
+# 2. Max & Average Pooling
+#   1) Max Pooling      -> 강한 특징 유지
+#   2) Average Pooling  -> 전체적인 특징 요약
 # 
+# 3. Output Tensor Shape
+# -> O = (I + 2P - K)/S + 1
+# -> Batch Size & Channel Count 유지
+# -> Learnable Parameters = 0
 # 
-# 
-# 
-# 
-# 
-# 
-# 
-# 
-# 
-# #
+# 4. Backpropagation
+# -> Max Pooling => 선택된 Maximum 위치에 Gradient 전달
+# -> Average Pooling => Gradient 균등 분배
+# -> Limitation: 공간 해상도 및 세부 정보 손실
 
 
 import numpy as np
