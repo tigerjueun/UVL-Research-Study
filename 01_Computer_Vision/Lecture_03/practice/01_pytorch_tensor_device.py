@@ -1,23 +1,29 @@
 # <Practice 01: Pytorch Tensor & Device>
+# 1. Tensor & Data Type 
+# -> Tensor: 다차원 수치 배열. Pytorch에서 모델 입력, Weight, Feature Map, Gradient 등을 표현   -> X = (N,C,H,W)
+# -> Float 32 => 일반적인 학습 데이터 및 Weight
+# -> int64 => Class Index 및 Label
+# -> Memory = Nurel x ElementSize
 # 
+# 2. Tensor Operation
+# -> Elemen-wise Multiplication: A * B
+# -> Matrix Multiplication: A @ B
+# -> (m,n) x (n,p) => (m,p)
+# -> Fully Connected Layer: Y = XW_T + b
 # 
+# 3. Broadcasting
+# -> 호환 가능한 서로 다른 Tensor Shape 간 연산
+# -> (N,C) + (C, ) => (N,C)
+# -> Bias를 여러 Batch 또는 공간 위치에 적용할 때 활용
 # 
-# 
-# 
-# 
-# 
-# 
-# 
-# 
-# 
-# 
-# 
-# #
+# 4. Device & Numpy
+# -> Numpy => Tensor => Device => Operation => CPU => Numpy
+# -> torch.from_numpy(): NumPy 배열과 메모리 공유
+# -> 연산에 참여하는 Tensor와 모델의 Device가 일치해야 한다.
 
 
 import torch
 import numpy as np
-
 
 # =====================================
 # 1. Device
