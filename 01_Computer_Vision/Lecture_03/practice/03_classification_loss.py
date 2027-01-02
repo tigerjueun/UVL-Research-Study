@@ -26,7 +26,7 @@
 # 
 # 6. Cross Entropy Gradient
 # -> 단일 데이터 기준. Batch 평균 Loss는 N으로 나누다.
-# -> Input => Linear => Logits => Loss => Backpropagation => Parameter Update
+# -> Input => Linear => Logits => Loss => Backpropagation => Parameter Update 
 
 
 import torch
